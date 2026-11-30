@@ -1,0 +1,16 @@
+create database college_db;
+
+create table students(
+studentid int primary key,
+studentName varchar(50),
+dept varchar(50),
+marks double
+);
+
+insert into students values (101, "keertu", "cse", 90);
+
+select * from students where marks > 75;
+
+update students
+set marks = 90
+where studentid = 101;
